@@ -1,0 +1,4 @@
+package acuario
+
+class Acuario {
+}
